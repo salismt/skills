@@ -1,0 +1,50 @@
+{
+  "name": "salismt-skills",
+  "description": "Every agent skill and plugin by salismt, installable from one place. Each lives in its own repository; this marketplace points at them.",
+  "owner": {"name": "salismt", "url": "https://github.com/salismt"},
+  "plugins": [
+    {
+      "name": "cinematic-explainer",
+      "source": {"source": "github", "repo": "salismt/cinematic-explainer"},
+      "description": "Turn any content into a short cinematic explainer film (ray-marched 3D places, captions, narration, sound) as one HTML page and an MP4. Starts by asking for theme, audience, key message, duration, voice and references.",
+      "category": "productivity",
+      "tags": ["video", "explainer", "storytelling", "webgl", "narration"],
+      "homepage": "https://github.com/salismt/cinematic-explainer"
+    },
+    {
+      "name": "multi-agent-debate",
+      "source": {"source": "github", "repo": "salismt/multi-agent-debate"},
+      "description": "For high-stakes, contested decisions: opposed personas debate as parallel subagents, an evidence-citing judge decides, and chain-of-verification checks the claims that carry the verdict.",
+      "version": "0.1.0",
+      "author": {"name": "salismt", "url": "https://github.com/salismt"},
+      "license": "MIT",
+      "category": "productivity",
+      "tags": ["decision-making", "debate", "subagents", "research"],
+      "homepage": "https://github.com/salismt/multi-agent-debate"
+    },
+    {
+      "name": "agent-pace",
+      "source": {"source": "git-subdir", "url": "salismt/agent-pace", "path": "plugin"},
+      "description": "Let coding agents run and get interrupted only when they break a promise you made: a claims ledger, a reply word cap and a comprehension gate. Adds hooks; inert in any project without pace.toml.",
+      "category": "development",
+      "tags": ["agents", "hooks", "guardrails", "code-review"],
+      "homepage": "https://github.com/salismt/agent-pace"
+    },
+    {
+      "name": "prd-to-prototype",
+      "source": {"source": "github", "repo": "salismt/prd-to-prototype"},
+      "description": "Turn a web PRD into a clickable prototype of the existing app with a stateful mock backend and Playwright acceptance evidence, before the backend is built.",
+      "category": "development",
+      "tags": ["prd", "prototype", "playwright", "acceptance-tests"],
+      "homepage": "https://github.com/salismt/prd-to-prototype"
+    },
+    {
+      "name": "defnafix-skills",
+      "source": {"source": "github", "repo": "salismt/defnafix-skills"},
+      "description": "Defensive incident-response skills for Android banking-fraud cases: read-only device triage, static malware analysis, evidence packaging and passive threat intelligence.",
+      "category": "security",
+      "tags": ["incident-response", "android", "malware-analysis", "forensics"],
+      "homepage": "https://github.com/salismt/defnafix-skills"
+    }
+  ]
+}
