@@ -34,6 +34,17 @@
       "homepage": "https://github.com/salismt/ambition-ladder"
     },
     {
+      "name": "youtube-slide-summary",
+      "source": {"source": "github", "repo": "salismt/youtube-slide-summary"},
+      "description": "Turn a YouTube talk with slides into a verified slide-by-slide Google Doc: a real screenshot of every slide, clickable timestamps, numbers read off the slides and claims checked against the transcript.",
+      "version": "0.1.0",
+      "author": {"name": "salismt", "url": "https://github.com/salismt"},
+      "license": "MIT",
+      "category": "productivity",
+      "tags": ["youtube", "summary", "slides", "screenshots", "google-docs"],
+      "homepage": "https://github.com/salismt/youtube-slide-summary"
+    },
+    {
       "name": "agent-pace",
       "source": {"source": "git-subdir", "url": "salismt/agent-pace", "path": "plugin"},
       "description": "Let coding agents run and get interrupted only when they break a promise you made: a claims ledger, a reply word cap and a comprehension gate. Adds hooks; inert in any project without pace.toml.",
