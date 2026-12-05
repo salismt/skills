@@ -23,6 +23,17 @@
       "homepage": "https://github.com/salismt/multi-agent-debate"
     },
     {
+      "name": "ambition-ladder",
+      "source": {"source": "github", "repo": "salismt/ambition-ladder"},
+      "description": "Rethink a plan, estimate, roadmap or backlog for 10-100x cheaper building with agents, then name the checks each step needs first: verify the work, decide what ships, kill what doesn't. Based on Addy Osmani's essay.",
+      "version": "0.1.0",
+      "author": {"name": "salismt", "url": "https://github.com/salismt"},
+      "license": "MIT",
+      "category": "productivity",
+      "tags": ["planning", "estimation", "roadmap", "agents", "verification"],
+      "homepage": "https://github.com/salismt/ambition-ladder"
+    },
+    {
       "name": "agent-pace",
       "source": {"source": "git-subdir", "url": "salismt/agent-pace", "path": "plugin"},
       "description": "Let coding agents run and get interrupted only when they break a promise you made: a claims ledger, a reply word cap and a comprehension gate. Adds hooks; inert in any project without pace.toml.",
