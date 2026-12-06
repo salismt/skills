@@ -1,83 +1,190 @@
 {
   "name": "salismt-skills",
   "description": "Every agent skill and plugin by salismt, installable from one place. Each lives in its own repository; this marketplace points at them.",
-  "owner": {"name": "salismt", "url": "https://github.com/salismt"},
+  "owner": {
+    "name": "salismt",
+    "url": "https://github.com/salismt"
+  },
   "plugins": [
     {
       "name": "cinematic-explainer",
-      "source": {"source": "github", "repo": "salismt/cinematic-explainer"},
+      "source": {
+        "source": "github",
+        "repo": "salismt/cinematic-explainer"
+      },
       "description": "Turn any content into a short cinematic explainer film (ray-marched 3D places, captions, narration, sound) as one HTML page and an MP4. Starts by asking for theme, audience, key message, duration, voice and references.",
       "category": "productivity",
-      "tags": ["video", "explainer", "storytelling", "webgl", "narration"],
+      "tags": [
+        "video",
+        "explainer",
+        "storytelling",
+        "webgl",
+        "narration"
+      ],
       "homepage": "https://github.com/salismt/cinematic-explainer"
     },
     {
       "name": "multi-agent-debate",
-      "source": {"source": "github", "repo": "salismt/multi-agent-debate"},
+      "source": {
+        "source": "github",
+        "repo": "salismt/multi-agent-debate"
+      },
       "description": "For high-stakes, contested decisions: opposed personas debate as parallel subagents, an evidence-citing judge decides, and chain-of-verification checks the claims that carry the verdict.",
       "version": "0.1.0",
-      "author": {"name": "salismt", "url": "https://github.com/salismt"},
+      "author": {
+        "name": "salismt",
+        "url": "https://github.com/salismt"
+      },
       "license": "MIT",
       "category": "productivity",
-      "tags": ["decision-making", "debate", "subagents", "research"],
+      "tags": [
+        "decision-making",
+        "debate",
+        "subagents",
+        "research"
+      ],
       "homepage": "https://github.com/salismt/multi-agent-debate"
     },
     {
       "name": "ambition-ladder",
-      "source": {"source": "github", "repo": "salismt/ambition-ladder"},
+      "source": {
+        "source": "github",
+        "repo": "salismt/ambition-ladder"
+      },
       "description": "Rethink a plan, estimate, roadmap or backlog for 10-100x cheaper building with agents, then name the checks each step needs first: verify the work, decide what ships, kill what doesn't. Based on Addy Osmani's essay.",
       "version": "0.1.0",
-      "author": {"name": "salismt", "url": "https://github.com/salismt"},
+      "author": {
+        "name": "salismt",
+        "url": "https://github.com/salismt"
+      },
       "license": "MIT",
       "category": "productivity",
-      "tags": ["planning", "estimation", "roadmap", "agents", "verification"],
+      "tags": [
+        "planning",
+        "estimation",
+        "roadmap",
+        "agents",
+        "verification"
+      ],
       "homepage": "https://github.com/salismt/ambition-ladder"
     },
     {
       "name": "youtube-slide-summary",
-      "source": {"source": "github", "repo": "salismt/youtube-slide-summary"},
+      "source": {
+        "source": "github",
+        "repo": "salismt/youtube-slide-summary"
+      },
       "description": "Turn a YouTube talk with slides into a verified slide-by-slide Google Doc: a real screenshot of every slide, clickable timestamps, numbers read off the slides and claims checked against the transcript.",
       "version": "0.1.0",
-      "author": {"name": "salismt", "url": "https://github.com/salismt"},
+      "author": {
+        "name": "salismt",
+        "url": "https://github.com/salismt"
+      },
       "license": "MIT",
       "category": "productivity",
-      "tags": ["youtube", "summary", "slides", "screenshots", "google-docs"],
+      "tags": [
+        "youtube",
+        "summary",
+        "slides",
+        "screenshots",
+        "google-docs"
+      ],
       "homepage": "https://github.com/salismt/youtube-slide-summary"
     },
     {
       "name": "agent-pace",
-      "source": {"source": "git-subdir", "url": "salismt/agent-pace", "path": "plugin"},
+      "source": {
+        "source": "git-subdir",
+        "url": "salismt/agent-pace",
+        "path": "plugin"
+      },
       "description": "Let coding agents run and get interrupted only when they break a promise you made: a claims ledger, a reply word cap and a comprehension gate. Adds hooks; inert in any project without pace.toml.",
       "category": "development",
-      "tags": ["agents", "hooks", "guardrails", "code-review"],
+      "tags": [
+        "agents",
+        "hooks",
+        "guardrails",
+        "code-review"
+      ],
       "homepage": "https://github.com/salismt/agent-pace"
     },
     {
       "name": "prd-to-prototype",
-      "source": {"source": "github", "repo": "salismt/prd-to-prototype"},
+      "source": {
+        "source": "github",
+        "repo": "salismt/prd-to-prototype"
+      },
       "description": "Turn a web PRD into a clickable prototype of the existing app with a stateful mock backend and Playwright acceptance evidence, before the backend is built.",
       "category": "development",
-      "tags": ["prd", "prototype", "playwright", "acceptance-tests"],
+      "tags": [
+        "prd",
+        "prototype",
+        "playwright",
+        "acceptance-tests"
+      ],
       "homepage": "https://github.com/salismt/prd-to-prototype"
     },
     {
       "name": "defnafix-skills",
-      "source": {"source": "github", "repo": "salismt/defnafix-skills"},
+      "source": {
+        "source": "github",
+        "repo": "salismt/defnafix-skills"
+      },
       "description": "Defensive incident-response skills for Android banking-fraud cases: read-only device triage, static malware analysis, evidence packaging and passive threat intelligence.",
       "category": "security",
-      "tags": ["incident-response", "android", "malware-analysis", "forensics"],
+      "tags": [
+        "incident-response",
+        "android",
+        "malware-analysis",
+        "forensics"
+      ],
       "homepage": "https://github.com/salismt/defnafix-skills"
     },
     {
       "name": "viral-hooks",
-      "source": {"source": "github", "repo": "salismt/viral-hooks"},
+      "source": {
+        "source": "github",
+        "repo": "salismt/viral-hooks"
+      },
       "description": "Write the opening hook of a TikTok, Reels or Shorts video from the ten formats that broke out most in Volume's Dec 2026 library, matched to what the creator can film, then test each against the account's usual reach. Never puts an unconfirmed number or claim in a hook.",
       "version": "0.1.0",
-      "author": {"name": "salismt", "url": "https://github.com/salismt"},
+      "author": {
+        "name": "salismt",
+        "url": "https://github.com/salismt"
+      },
       "license": "MIT",
       "category": "productivity",
-      "tags": ["tiktok", "reels", "shorts", "hooks", "content"],
+      "tags": [
+        "tiktok",
+        "reels",
+        "shorts",
+        "hooks",
+        "content"
+      ],
       "homepage": "https://github.com/salismt/viral-hooks"
+    },
+    {
+      "name": "map-story",
+      "source": {
+        "source": "github",
+        "repo": "salismt/map-story"
+      },
+      "description": "Turn a voiceover into a collage-style map explainer video drawn in code (engraved map, flying camera, halftone cut-outs, one accent colour, ransom letters) for 16:9, 9:16, 1:1 and 4:5. Asks the format questions first and checks every aspect's layout before rendering.",
+      "version": "0.1.0",
+      "author": {
+        "name": "salismt",
+        "url": "https://github.com/salismt"
+      },
+      "license": "MIT",
+      "category": "productivity",
+      "tags": [
+        "video",
+        "animation",
+        "map",
+        "explainer",
+        "short-form-video"
+      ],
+      "homepage": "https://github.com/salismt/map-story"
     }
   ]
 }
