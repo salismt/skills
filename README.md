@@ -24,6 +24,7 @@ Other agents (Codex, Cursor, OpenCode, Amp and [others](https://github.com/verce
 | `agent-pace` | Lets coding agents run and interrupts only when one breaks a promise you made. It has a claims ledger, a cap on reply length and a comprehension gate. | [salismt/agent-pace](https://github.com/salismt/agent-pace) |
 | `prd-to-prototype` | Turns a web PRD into a clickable prototype of the existing app, with a stateful mock backend and Playwright acceptance evidence. | [salismt/prd-to-prototype](https://github.com/salismt/prd-to-prototype) |
 | `defnafix-skills` | Defensive incident response for Android banking-fraud cases: read-only device triage, static malware analysis, evidence packaging and passive threat intelligence. | [salismt/defnafix-skills](https://github.com/salismt/defnafix-skills) |
+| `viral-hooks` | Writes the opening hook of a TikTok, Reels or Shorts video (spoken line, on-screen text, first frame) from the ten formats that broke out most in Volume's December 2026 library, then tests each against your account's usual reach. It never puts a number or claim in a hook that you didn't give it. | [salismt/viral-hooks](https://github.com/salismt/viral-hooks) |
 
 `agent-pace` installs hooks that run a Python script before edits and shell commands. In a project without `pace.toml` the script does nothing. Read [its README](https://github.com/salismt/agent-pace) before you install it.
 

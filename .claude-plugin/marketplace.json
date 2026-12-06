@@ -67,6 +67,17 @@
       "category": "security",
       "tags": ["incident-response", "android", "malware-analysis", "forensics"],
       "homepage": "https://github.com/salismt/defnafix-skills"
+    },
+    {
+      "name": "viral-hooks",
+      "source": {"source": "github", "repo": "salismt/viral-hooks"},
+      "description": "Write the opening hook of a TikTok, Reels or Shorts video from the ten formats that broke out most in Volume's Dec 2026 library, matched to what the creator can film, then test each against the account's usual reach. Never puts an unconfirmed number or claim in a hook.",
+      "version": "0.1.0",
+      "author": {"name": "salismt", "url": "https://github.com/salismt"},
+      "license": "MIT",
+      "category": "productivity",
+      "tags": ["tiktok", "reels", "shorts", "hooks", "content"],
+      "homepage": "https://github.com/salismt/viral-hooks"
     }
   ]
 }
