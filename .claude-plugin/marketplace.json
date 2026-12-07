@@ -185,6 +185,29 @@
         "short-form-video"
       ],
       "homepage": "https://github.com/salismt/map-story"
+    },
+    {
+      "name": "right-size-intelligence",
+      "source": {
+        "source": "github",
+        "repo": "salismt/right-size-intelligence"
+      },
+      "description": "Decide how much model a task is worth: which model, effort level, router, fine-tune or no model at all, judged by the measured cost of one good result on your own cases. Based on Satya Nadella's essay The Two Frontiers of Intelligence, corrected against benchmarks and research.",
+      "version": "0.1.0",
+      "author": {
+        "name": "salismt",
+        "url": "https://github.com/salismt"
+      },
+      "license": "MIT",
+      "category": "development",
+      "tags": [
+        "model-selection",
+        "llm-cost",
+        "evals",
+        "routing",
+        "agents"
+      ],
+      "homepage": "https://github.com/salismt/right-size-intelligence"
     }
   ]
 }
