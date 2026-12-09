@@ -208,6 +208,29 @@
         "agents"
       ],
       "homepage": "https://github.com/salismt/right-size-intelligence"
+    },
+    {
+      "name": "factory-techniques",
+      "source": {
+        "source": "github",
+        "repo": "salismt/factory-techniques"
+      },
+      "description": "Push agent judgment down into checks your codebase owns: types, lint and architecture rules, codemods, property and mutation tests, formal models, runtime invariants and CI gates. Encode a repeated agent mistake as a failing check, audit how well a repo polices itself, or learn one technique on your own code.",
+      "version": "0.1.0",
+      "author": {
+        "name": "salismt",
+        "url": "https://github.com/salismt"
+      },
+      "license": "MIT",
+      "category": "development",
+      "tags": [
+        "agents",
+        "static-analysis",
+        "testing",
+        "formal-methods",
+        "ci"
+      ],
+      "homepage": "https://github.com/salismt/factory-techniques"
     }
   ]
 }
