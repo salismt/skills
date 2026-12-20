@@ -1,0 +1,14 @@
+{
+  "name": "agent-pace",
+  "description": "Set up Pace, verify claims and run comprehension checks manually. Automatic hooks require separate setup.",
+  "homepage": "https://github.com/salismt/agent-pace",
+  "skills": "./skills/",
+  "author": {
+    "name": "salismt"
+  },
+  "interface": {
+    "displayName": "Agent Pace",
+    "shortDescription": "Set up Pace, verify claims and run comprehension checks manually. Automatic hooks require separate setup.",
+    "category": "Development"
+  }
+}

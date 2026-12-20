@@ -1,0 +1,14 @@
+{
+  "name": "factory-techniques",
+  "description": "Push agent judgment down into checks your codebase owns: types, lint and architecture rules, codemods, property and mutation tests, formal models, runtime invariants and CI gates. Encode a repeated agent mistake as a failing check, audit how well a repo polices itself, or learn one technique on your own code.",
+  "homepage": "https://github.com/salismt/factory-techniques",
+  "skills": "./skills/",
+  "author": {
+    "name": "salismt"
+  },
+  "interface": {
+    "displayName": "Factory Techniques",
+    "shortDescription": "Push agent judgment down into checks your codebase owns: types, lint and architecture rules, codemods, property and mutation tests, formal models, runtime invariants and CI gates. Encode a repeated agent mistake as a failing check, audit how well a repo polices itself, or learn one technique on your own code.",
+    "category": "Development"
+  }
+}

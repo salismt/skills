@@ -1,0 +1,14 @@
+{
+  "name": "right-size-intelligence",
+  "description": "Decide how much model a task is worth: which model, effort level, router, fine-tune or no model at all, judged by the measured cost of one good result on your own cases. Based on Satya Nadella's essay The Two Frontiers of Intelligence, corrected against benchmarks and research.",
+  "homepage": "https://github.com/salismt/right-size-intelligence",
+  "skills": "./skills/",
+  "author": {
+    "name": "salismt"
+  },
+  "interface": {
+    "displayName": "Right Size Intelligence",
+    "shortDescription": "Decide how much model a task is worth: which model, effort level, router, fine-tune or no model at all, judged by the measured cost of one good result on your own cases. Based on Satya Nadella's essay The Two Frontiers of Intelligence, corrected against benchmarks and research.",
+    "category": "Development"
+  }
+}

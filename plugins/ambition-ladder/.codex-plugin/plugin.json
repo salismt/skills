@@ -1,0 +1,14 @@
+{
+  "name": "ambition-ladder",
+  "description": "Rethink a plan, estimate, roadmap or backlog for 10-100x cheaper building with agents, then name the checks each step needs first: verify the work, decide what ships, kill what doesn't. Based on Addy Osmani's essay.",
+  "homepage": "https://github.com/salismt/ambition-ladder",
+  "skills": "./skills/",
+  "author": {
+    "name": "salismt"
+  },
+  "interface": {
+    "displayName": "Ambition Ladder",
+    "shortDescription": "Rethink a plan, estimate, roadmap or backlog for 10-100x cheaper building with agents, then name the checks each step needs first: verify the work, decide what ships, kill what doesn't. Based on Addy Osmani's essay.",
+    "category": "Productivity"
+  }
+}

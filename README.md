@@ -1,17 +1,36 @@
 # salismt/skills
 
-My agent skills and plugins in one place. Each one lives in its own repository, so you can read, fork or star it on its own. This repository is a Claude Code plugin marketplace that points at all of them.
+11 plugins containing 16 skills. Install a plugin in Codex or Claude Code, or pick individual skills for any agent that reads [Agent Skills](https://agentskills.io/).
 
-## Install
+## Codex
 
-Claude Code:
+Add `salismt/skills` in the plugin directory and select **Salis Skills**. From the CLI, try one plugin with
+
+```sh
+codex plugin marketplace add salismt/skills
+codex plugin list --marketplace salismt-skills --available --json
+codex plugin add ambition-ladder@salismt-skills
+```
+
+If you already added this repository and only see Agent Pace, run `codex plugin marketplace upgrade salismt-skills` and reopen the plugin directory.
+
+## Individual skills
+
+```sh
+npx skills add salismt/skills --list
+npx skills add salismt/skills --skill ambition-ladder
+```
+
+Choose your agent in the installer, or copy a complete `plugins/<plugin>/skills/<skill>/` directory to its skill search path. Agent Pace includes `pace`, `claims` and `comprehension-gate`. DefnaFix includes `android-incident-triage`, `malware-static-analysis`, `evidence-handoff` and `passive-threat-intel`.
+
+Each host supplies its own tools and permissions. For example, YouTube Slide Summary uses ego-browser, Python, Pillow and a signed-in Google account. Multi-Agent Debate needs independent sessions for its full protocol.
+
+## Claude Code
 
 ```
 /plugin marketplace add salismt/skills
-/plugin install <name>@salismt-skills
+/plugin install ambition-ladder@salismt-skills
 ```
-
-Other agents (Codex, Cursor, OpenCode, Amp and [others](https://github.com/vercel-labs/skills#supported-agents)): install any repository below with `npx skills add salismt/<repo>`. You can also copy its `skills/<name>/` folder into your agent's skills folder.
 
 ## What's here
 
@@ -29,12 +48,14 @@ Other agents (Codex, Cursor, OpenCode, Amp and [others](https://github.com/verce
 | `right-size-intelligence` | Decides how much model a task is worth: which model, which effort level, whether to build a router or fine-tune, or whether to use no model at all. It judges each option by the measured cost of one good result on your own cases, and includes a script that computes it. Based on Satya Nadella's essay *The Two Frontiers of Intelligence*, corrected against benchmarks and research. | [salismt/right-size-intelligence](https://github.com/salismt/right-size-intelligence) |
 | `factory-techniques` | Turns agent rules into checks your codebase owns. When an agent repeats a mistake, it picks the most deterministic fix (a type, lint or architecture rule, codemod, property or mutation test, formal model, runtime invariant or CI gate), proves the check fails on the bad code and wires it into CI. It can also audit how well a repo polices itself, or teach one technique on your own code. | [salismt/factory-techniques](https://github.com/salismt/factory-techniques) |
 
-`agent-pace` installs hooks that run a Python script before edits and shell commands. In a project without `pace.toml` the script does nothing. Read [its README](https://github.com/salismt/agent-pace) before you install it.
+The portable Agent Pace skills include the Python checker and setup template. They run on request. Automatic enforcement requires [host-specific hooks](https://github.com/salismt/agent-pace). The original Claude plugin includes hooks.
 
-## How this repository works
+## Updating the catalog
 
-`.claude-plugin/marketplace.json` lists each plugin with a pointer to its source repository. Installing a plugin pulls it from that repository's default branch, so a fix there reaches you on your next plugin update. To add a skill, put it in its own repository under `skills/<name>/SKILL.md`, then add one entry here.
+Claude Code uses upstream repositories listed in `.claude-plugin/marketplace.json`. Codex uses `.agents/plugins/marketplace.json` and the same packaged skill folders as the standalone installer.
+
+To update a package, review the upstream commit and set its full SHA in `sources.json`. For a new plugin, also add its Claude entry and GitHub homepage. With Python 3.10+ and Git, run `python3 scripts/build.py build` into a fresh directory. Compare and replace the generated `plugins/` and `.agents/plugins/marketplace.json` together, including hidden files. Run `python3 scripts/check.py` with the Codex CLI installed. Upstream evaluation fixtures stay in their source repositories.
 
 ## License
 
-MIT. Each repository carries its own licence.
+MIT. Each packaged plugin includes its upstream license.

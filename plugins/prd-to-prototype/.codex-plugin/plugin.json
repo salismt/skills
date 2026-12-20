@@ -1,0 +1,14 @@
+{
+  "name": "prd-to-prototype",
+  "description": "Turn a web PRD into a clickable prototype of the existing app with a stateful mock backend and Playwright acceptance evidence, before the backend is built.",
+  "homepage": "https://github.com/salismt/prd-to-prototype",
+  "skills": "./skills/",
+  "author": {
+    "name": "salismt"
+  },
+  "interface": {
+    "displayName": "Prd To Prototype",
+    "shortDescription": "Turn a web PRD into a clickable prototype of the existing app with a stateful mock backend and Playwright acceptance evidence, before the backend is built.",
+    "category": "Development"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "viral-hooks",
+  "description": "Write the opening hook of a TikTok, Reels or Shorts video from the ten formats that broke out most in Volume's Dec 2026 library, matched to what the creator can film, then test each against the account's usual reach. Never puts an unconfirmed number or claim in a hook.",
+  "homepage": "https://github.com/salismt/viral-hooks",
+  "skills": "./skills/",
+  "author": {
+    "name": "salismt"
+  },
+  "interface": {
+    "displayName": "Viral Hooks",
+    "shortDescription": "Write the opening hook of a TikTok, Reels or Shorts video from the ten formats that broke out most in Volume's Dec 2026 library, matched to what the creator can film, then test each against the account's usual reach. Never puts an unconfirmed number or claim in a hook.",
+    "category": "Productivity"
+  }
+}

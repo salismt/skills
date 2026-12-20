@@ -1,0 +1,14 @@
+{
+  "name": "map-story",
+  "description": "Turn a voiceover into a collage-style map explainer video drawn in code (engraved map, flying camera, halftone cut-outs, one accent colour, ransom letters) for 16:9, 9:16, 1:1 and 4:5. Asks the format questions first and checks every aspect's layout before rendering.",
+  "homepage": "https://github.com/salismt/map-story",
+  "skills": "./skills/",
+  "author": {
+    "name": "salismt"
+  },
+  "interface": {
+    "displayName": "Map Story",
+    "shortDescription": "Turn a voiceover into a collage-style map explainer video drawn in code (engraved map, flying camera, halftone cut-outs, one accent colour, ransom letters) for 16:9, 9:16, 1:1 and 4:5. Asks the format questions first and checks every aspect's layout before rendering.",
+    "category": "Productivity"
+  }
+}

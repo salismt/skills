@@ -1,0 +1,14 @@
+{
+  "name": "defnafix-skills",
+  "description": "Defensive incident-response skills for Android banking-fraud cases: read-only device triage, static malware analysis, evidence packaging and passive threat intelligence.",
+  "homepage": "https://github.com/salismt/defnafix-skills",
+  "skills": "./skills/",
+  "author": {
+    "name": "salismt"
+  },
+  "interface": {
+    "displayName": "Defnafix Skills",
+    "shortDescription": "Defensive incident-response skills for Android banking-fraud cases: read-only device triage, static malware analysis, evidence packaging and passive threat intelligence.",
+    "category": "Security"
+  }
+}

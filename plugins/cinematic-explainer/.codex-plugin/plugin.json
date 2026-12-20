@@ -1,0 +1,14 @@
+{
+  "name": "cinematic-explainer",
+  "description": "Turn any content into a short cinematic explainer film (ray-marched 3D places, captions, narration, sound) as one HTML page and an MP4. Starts by asking for theme, audience, key message, duration, voice and references.",
+  "homepage": "https://github.com/salismt/cinematic-explainer",
+  "skills": "./skills/",
+  "author": {
+    "name": "salismt"
+  },
+  "interface": {
+    "displayName": "Cinematic Explainer",
+    "shortDescription": "Turn any content into a short cinematic explainer film (ray-marched 3D places, captions, narration, sound) as one HTML page and an MP4. Starts by asking for theme, audience, key message, duration, voice and references.",
+    "category": "Productivity"
+  }
+}

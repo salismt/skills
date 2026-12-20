@@ -1,0 +1,14 @@
+{
+  "name": "youtube-slide-summary",
+  "description": "Turn a YouTube talk with slides into a verified slide-by-slide Google Doc: a real screenshot of every slide, clickable timestamps, numbers read off the slides and claims checked against the transcript.",
+  "homepage": "https://github.com/salismt/youtube-slide-summary",
+  "skills": "./skills/",
+  "author": {
+    "name": "salismt"
+  },
+  "interface": {
+    "displayName": "Youtube Slide Summary",
+    "shortDescription": "Turn a YouTube talk with slides into a verified slide-by-slide Google Doc: a real screenshot of every slide, clickable timestamps, numbers read off the slides and claims checked against the transcript.",
+    "category": "Productivity"
+  }
+}

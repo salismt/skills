@@ -1,0 +1,140 @@
+{
+  "name": "salismt-skills",
+  "interface": {
+    "displayName": "Salis Skills"
+  },
+  "plugins": [
+    {
+      "name": "cinematic-explainer",
+      "source": {
+        "source": "local",
+        "path": "./plugins/cinematic-explainer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "multi-agent-debate",
+      "source": {
+        "source": "local",
+        "path": "./plugins/multi-agent-debate"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "ambition-ladder",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ambition-ladder"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "youtube-slide-summary",
+      "source": {
+        "source": "local",
+        "path": "./plugins/youtube-slide-summary"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "agent-pace",
+      "source": {
+        "source": "local",
+        "path": "./plugins/agent-pace"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development"
+    },
+    {
+      "name": "prd-to-prototype",
+      "source": {
+        "source": "local",
+        "path": "./plugins/prd-to-prototype"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development"
+    },
+    {
+      "name": "defnafix-skills",
+      "source": {
+        "source": "local",
+        "path": "./plugins/defnafix-skills"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Security"
+    },
+    {
+      "name": "viral-hooks",
+      "source": {
+        "source": "local",
+        "path": "./plugins/viral-hooks"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "map-story",
+      "source": {
+        "source": "local",
+        "path": "./plugins/map-story"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "right-size-intelligence",
+      "source": {
+        "source": "local",
+        "path": "./plugins/right-size-intelligence"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development"
+    },
+    {
+      "name": "factory-techniques",
+      "source": {
+        "source": "local",
+        "path": "./plugins/factory-techniques"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "multi-agent-debate",
+  "description": "For high-stakes, contested decisions: opposed personas debate as parallel subagents, an evidence-citing judge decides, and chain-of-verification checks the claims that carry the verdict.",
+  "homepage": "https://github.com/salismt/multi-agent-debate",
+  "skills": "./skills/",
+  "author": {
+    "name": "salismt"
+  },
+  "interface": {
+    "displayName": "Multi Agent Debate",
+    "shortDescription": "For high-stakes, contested decisions: opposed personas debate as parallel subagents, an evidence-citing judge decides, and chain-of-verification checks the claims that carry the verdict.",
+    "category": "Productivity"
+  }
+}
