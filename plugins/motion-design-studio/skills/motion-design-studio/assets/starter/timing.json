@@ -1,0 +1,10 @@
+{
+  "width": 1920, "height": 1080, "fps": 60, "duration": 4, "loop": true,
+  "bpm": 120,
+  "events": [
+    {"t": 0, "kind": "contact", "x": 0.28, "lift": 0.23},
+    {"t": 1, "kind": "contact", "x": 0.50, "lift": 0.26},
+    {"t": 2, "kind": "contact", "x": 0.72, "lift": 0.30},
+    {"t": 3, "kind": "contact", "x": 0.50, "lift": 0.20}
+  ]
+}

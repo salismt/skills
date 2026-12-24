@@ -231,6 +231,29 @@
         "ci"
       ],
       "homepage": "https://github.com/salismt/factory-techniques"
+    },
+    {
+      "name": "motion-design-studio",
+      "source": {
+        "source": "github",
+        "repo": "salismt/motion-design-studio"
+      },
+      "description": "Direct short animations from key poses to a checked MP4, with an editable canvas scene, optional Blender model and frame-level review.",
+      "version": "0.1.0",
+      "author": {
+        "name": "salismt",
+        "url": "https://github.com/salismt"
+      },
+      "license": "MIT",
+      "category": "productivity",
+      "tags": [
+        "motion-design",
+        "animation",
+        "video",
+        "blender",
+        "canvas"
+      ],
+      "homepage": "https://github.com/salismt/motion-design-studio"
     }
   ]
 }

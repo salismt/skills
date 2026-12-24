@@ -1,6 +1,6 @@
 # salismt/skills
 
-11 plugins containing 16 skills. Install a plugin in Codex or Claude Code, or pick individual skills for any agent that reads [Agent Skills](https://agentskills.io/).
+12 plugins containing 17 skills. Install a plugin in Codex or Claude Code, or pick individual skills for any agent that reads [Agent Skills](https://agentskills.io/).
 
 ## Codex
 
@@ -36,6 +36,7 @@ Each host supplies its own tools and permissions. For example, YouTube Slide Sum
 
 | Plugin | What it does | Repository |
 |---|---|---|
+| `motion-design-studio` | Directs short animations from key poses to a checked MP4. Includes an editable four-second loop and an optional Blender model. [Renderer setup](https://github.com/salismt/motion-design-studio#prerequisites) | [salismt/motion-design-studio](https://github.com/salismt/motion-design-studio) |
 | `cinematic-explainer` | Turns any content into a short cinematic explainer film, with ray-marched 3D places, captions, narration and sound, as one HTML page and an MP4. It starts by asking for the theme, audience, key message, duration, voice and references. | [salismt/cinematic-explainer](https://github.com/salismt/cinematic-explainer) |
 | `multi-agent-debate` | For high-stakes, contested decisions. Opposed personas debate as parallel subagents, a judge who must cite evidence decides, and a chain-of-verification pass checks the claims the verdict rests on. | [salismt/multi-agent-debate](https://github.com/salismt/multi-agent-debate) |
 | `ambition-ladder` | Rethinks a plan, estimate, roadmap or backlog for a world where agents make building 10 to 100 times cheaper, then names the checks each step needs first: verify the work, decide what ships, kill what doesn't. Based on Addy Osmani's essay *Your Ambition is your Agent's Bottleneck*. | [salismt/ambition-ladder](https://github.com/salismt/ambition-ladder) |

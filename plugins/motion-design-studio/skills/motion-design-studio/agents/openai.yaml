@@ -1,0 +1,4 @@
+interface:
+  display_name: "Motion Design Studio"
+  short_description: "Direct, render and check animated loops and short films"
+  default_prompt: "Use $motion-design-studio to storyboard a four-second fruit mascot loop and show me the key poses before rendering."

@@ -1,0 +1,14 @@
+{
+  "name": "motion-design-studio",
+  "description": "Direct short animations from key poses to a checked MP4, with an editable canvas scene, optional Blender model and frame-level review.",
+  "homepage": "https://github.com/salismt/motion-design-studio",
+  "skills": "./skills/",
+  "author": {
+    "name": "salismt"
+  },
+  "interface": {
+    "displayName": "Motion Design Studio",
+    "shortDescription": "Direct short animations from key poses to a checked MP4, with an editable canvas scene, optional Blender model and frame-level review.",
+    "category": "Productivity"
+  }
+}

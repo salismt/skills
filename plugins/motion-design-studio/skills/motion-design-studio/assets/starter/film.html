@@ -1,0 +1,85 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Apricot • studio proof</title>
+<style>
+body { margin:0; background:#142833; display:grid; min-height:100vh; place-items:center }
+canvas { display:block; max-width:100vw; max-height:100vh }
+</style>
+<canvas id="film" aria-label="A springy apricot hops across a blue stage"></canvas>
+<script type="module">
+const T = await (await fetch('./timing.json')).json();
+const canvas = document.querySelector('#film');
+const W = canvas.width = T.width, H = canvas.height = T.height;
+const ctx = canvas.getContext('2d', {alpha:false});
+const contacts = T.events.filter(e => e.kind === 'contact');
+const tau = Math.PI * 2;
+function oval(x,y,w,h,fill,angle=0) {
+  ctx.fillStyle = fill;
+  ctx.beginPath();
+  ctx.ellipse(x,y,w,h,angle,0,tau);
+  ctx.fill();
+}
+
+window.renderAt = seconds => {
+  const t = ((seconds % T.duration) + T.duration) % T.duration;
+  const i = contacts.findLastIndex(c => c.t <= t);
+  const from = contacts[i], to = contacts[(i+1) % contacts.length];
+  const p = (t-from.t) / ((to.t || T.duration) - from.t);
+  const flight = 4*p*(1-p);
+  const dx = to.x-from.x, x = W*(from.x + dx*p*p*(3-2*p));
+  const r = Math.min(.144*W,.228*H), floor = H*.89;
+  const h = flight * H * from.lift;
+  // Compress at the endpoints, stretch on release, relax at the apex.
+  const sy = 1 - .28*Math.exp(-90*flight**2) + .14*Math.sin(Math.PI*flight);
+  const sx = 1/Math.sqrt(sy);
+  const ink = '#262238';
+  ctx.fillStyle = '#A6DADA';
+  ctx.fillRect(0,0,W,H);
+  ctx.fillStyle = '#6EB4BB';
+  ctx.fillRect(0,H*.74,W,H);
+  oval(x,floor,r*(1.12-.55*flight),r*.115,'rgba(27,67,89,'+(.49-.34*flight)+')');
+  ctx.save();
+  ctx.translate(x, floor-h-r*sy);
+  ctx.rotate(-.15 * Math.sign(dx)*Math.sin(tau*p));
+  ctx.scale(r*sx,r*sy);
+  // Two leaves lag behind the change in direction.
+  ctx.save();
+  ctx.translate(0,-.90);
+  ctx.rotate(.2*Math.sin(tau*p) - .1*Math.sin(2*tau*p));
+  oval(-.17,-.12,.27,.12,'#205148',.65);
+  oval(.22,-.145,.335,.145,'#277555',-.55);
+  ctx.restore();
+  const skin = ctx.createRadialGradient(-.4,-.49,.03,-.16,-.26,1.26);
+  skin.addColorStop(0,'#FFD17B');
+  skin.addColorStop(.58,'#FF9348');
+  skin.addColorStop(.93,'#E54B2F');
+  skin.addColorStop(1,'#C94335');
+  oval(0,0,1,1,skin);
+  oval(-.53,-.55,.16,.064,'#FFE2AA',-.69);
+  const gaze = .18*Math.sin(tau*(i+p+.27)/contacts.length);
+  ctx.translate(gaze,-.07*flight);
+  const eye = .025+.117*Math.min(1,flight*5);
+  for (const side of [-1,1]) {
+    oval(side*.33,-.04,.074,eye,ink);
+    if (eye>.10) oval(side*.33-.019,-.089,.022,.026,'#fff5dc');
+    oval(side*.54,.13,.11,.05,'#F06A45');
+  }
+  ctx.strokeStyle = ink;
+  ctx.lineCap = 'round';
+  ctx.lineWidth = .036;
+  ctx.beginPath();
+  ctx.arc(0,.077,.127,.16*Math.PI,.84*Math.PI);
+  ctx.stroke();
+  ctx.restore();
+};
+await document.fonts.ready;
+window.renderAt(0);
+window.READY = true;
+if (!location.search.includes('render') && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const start = performance.now();
+  requestAnimationFrame(function preview(now) {
+    window.renderAt((now-start)/1000);
+    requestAnimationFrame(preview);
+  });
+}
+</script>
