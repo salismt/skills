@@ -1,0 +1,52 @@
+<!DOCTYPE html><meta charset="UTF-8">
+<style>body{margin:0}canvas{width:100%}</style>
+<canvas id="film"></canvas>
+<script type="module">
+import * as T from './node_modules/three/build/three.module.js';
+const clock=await (await fetch('timing.json')).json();
+const renderer=new T.WebGLRenderer({canvas:document.querySelector('canvas'),antialias:true});
+renderer.setSize(clock.width,clock.height,false);
+renderer.shadowMap.enabled=true;
+renderer.shadowMap.type=T.PCFShadowMap;
+const scene=new T.Scene();
+const aspect = clock.width / clock.height;
+const halfHeight = Math.max(2.25, 2.25 / aspect);
+const halfWidth = halfHeight * aspect;
+const camera=new T.OrthographicCamera(-halfWidth,halfWidth,halfHeight,-halfHeight,.01,100);
+camera.position.set(0,2,9); camera.lookAt(0,0,0);
+scene.background=new T.Color('#f0eee6');
+const floor=new T.Mesh(new T.PlaneGeometry(90,90),new T.ShadowMaterial({opacity:.16,color:0x352012}));
+floor.rotation.x=-Math.PI/2;floor.position.y=-1.7;floor.receiveShadow=true;scene.add(floor);
+const key=new T.DirectionalLight(0xfff4e5,2.45);
+key.position.set(-3,7,4);key.castShadow=true;key.shadow.mapSize.set(1024,1024);key.shadow.normalBias=.017;
+Object.assign(key.shadow.camera,{left:-5,right:5,bottom:-5,top:5});
+const edge=new T.DirectionalLight(0xffeee4,2.2);edge.position.set(4,2,-3);
+scene.add(key,edge,new T.HemisphereLight(0xfffaff,0xc0aaba,1.58));
+const group=new T.Group();group.position.x=clock.plate ? halfWidth*.29 : 0;scene.add(group);
+const colors=['#452369','#6445a5','#8864cd','#a184e8','#ff5518','#ff7846','#ff9855','#ffc184','#ffdcad'];
+for(let i=0;i<9;i++){
+ const mesh=new T.Mesh(new T.TorusGeometry(1.05,.132,24,88),new T.MeshStandardMaterial({color:colors[i],roughness:.33}));
+ mesh.castShadow=mesh.receiveShadow=true;
+ group.add(mesh);
+}
+window.renderAt=t=>{
+ const a=2*Math.PI*(clock.loop ? t%clock.duration : t)/clock.duration;
+ group.rotation.set(-.18+.28*Math.sin(a),.69+.22*Math.cos(a),.21);
+ group.children.forEach((ring,i)=>{
+    const phase=a-i*.51;
+    ring.position.set(.16*Math.sin(phase),.25*Math.cos(phase),(i-4)*.32);
+    ring.rotation.x=.13*Math.sin(phase); ring.rotation.y=.12*Math.cos(phase);
+    ring.scale.setScalar(.947+.11*Math.cos(phase));
+ });
+ renderer.render(scene,camera);
+};
+renderAt(0); window.READY=true;
+if (!location.search.includes("render") && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const start = performance.now();
+  requestAnimationFrame(function play(now) {
+    const t = (now-start)/1000;
+    renderAt(clock.loop ? t : Math.min(t, clock.duration));
+    if (clock.loop || t < clock.duration) requestAnimationFrame(play);
+  });
+}
+</script>

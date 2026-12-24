@@ -238,8 +238,8 @@
         "source": "github",
         "repo": "salismt/motion-design-studio"
       },
-      "description": "Direct short animations from key poses to a checked MP4, with an editable canvas scene, optional Blender model and frame-level review.",
-      "version": "0.1.0",
+      "description": "Choose HyperFrames with GSAP, Three.js, Remotion or Canvas from a brief, then render and check an editable short film.",
+      "version": "2.0.0",
       "author": {
         "name": "salismt",
         "url": "https://github.com/salismt"
@@ -247,11 +247,14 @@
       "license": "MIT",
       "category": "productivity",
       "tags": [
-        "motion-design",
         "animation",
-        "video",
-        "blender",
-        "canvas"
+        "motion-design",
+        "hyperframes",
+        "gsap",
+        "threejs",
+        "remotion",
+        "canvas",
+        "blender"
       ],
       "homepage": "https://github.com/salismt/motion-design-studio"
     }

@@ -1,4 +1,4 @@
 interface:
   display_name: "Motion Design Studio"
-  short_description: "Direct, render and check animated loops and short films"
-  default_prompt: "Use $motion-design-studio to storyboard a four-second fruit mascot loop and show me the key poses before rendering."
+  short_description: "Choose an animation engine and render a checked MP4"
+  default_prompt: "Use $motion-design-studio to choose the best engine for a 3D product reveal with animated titles and show me the key poses."

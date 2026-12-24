@@ -13,7 +13,68 @@ python -m playwright install chromium --only-shell
 
 On Windows activate `.venv\Scripts\Activate.ps1` in PowerShell. Playwright drives Chromium. NumPy and Pillow measure and lay out evidence. The imageio-ffmpeg wheel supplies FFmpeg on supported systems. If the binary is missing, set IMAGEIO_FFMPEG_EXE to a working build with libx264, AAC and ebur128. Linux may also require Chromium's OS libraries.
 
-## Four-second proof
+## Select and initialize
+
+Run these commands from a writable parent folder. `plan` and `init` need only Python 3.10+. The CLI selects a starter using English cues. The director reads the actual request and resolves ambiguous cases. Quote user text as data. Use a short summary that omits sensitive details because the project saves it in `brief.md`.
+
+```sh
+STUDIO="$SKILL/scripts/studio.py"
+python "$STUDIO" plan "3D product with animated titles"
+python "$STUDIO" init launch --brief "3D product with animated titles"
+cd launch
+npm install --ignore-scripts
+```
+
+The recommended route, reason and dependencies are in `studio.json`. For a known route use `--engine canvas`, `--engine three`, `--engine hyperframes` or `--engine remotion` on init. Add `--three` for a separate 3D background on either compositor. Use `--no-three` to exclude it, for example when the user supplies finished 3D footage. The initializer refuses existing directories. Reuse an existing film in place. Projects without a manifest retain the original Canvas behavior.
+
+Run npm only when init creates package.json. Use Node.js 22.19+ and npm. Keep the generated lockfile and use `npm ci --ignore-scripts` for subsequent installs. HyperFrames also needs ffmpeg and ffprobe on PATH. For native rendering the wrapper first checks PUPPETEER_EXECUTABLE_PATH, then tries the Playwright browser. If neither exists the native CLI may download its own browser. Use a compatible local Chromium path when downloads are unavailable. Run only trusted project code.
+
+## Direct and render
+
+The new examples start at 960 × 540, 30 fps and three seconds for a fast proof. The Canvas example retains its original format. Set timing.json to the intended delivery specs, adapt the scene, and review the new framing. Static dimensions alone cannot recompose the design for portrait. Reference events in timing.json from the scene. Store variants in separate files.
+
+### Three.js or Canvas
+
+Draw a full frame synchronously into one opaque canvas#film from window.renderAt(seconds). Set window.READY after all models, fonts and textures load. Stop wall-clock playback under ?render. Three.js uses the locally installed module and WebGL2. Keep pixel ratio at one and use the clock's dimensions. Use absolute time for animation mixers and effects.
+
+```sh
+python "$STUDIO" stills 0 .75 1.5
+python "$STUDIO" render --sub 4 --out draft.mp4
+python "$STUDIO" check draft.mp4
+```
+
+### Mixed 3D projects
+
+Only for projects with `plate: true`, the background pass renders film.html into public/plate.mp4. It shares the compositor's clock. Inspect the 3D stills first. Rebuild the background after any change in geometry, camera, lighting or clock. Reuse the same background for text-only revisions. Before the final composite run `plate` with the final sample count and check it again.
+
+```sh
+python "$STUDIO" stills --plate 0 .75 1.5
+python "$STUDIO" plate --sub 4
+python "$STUDIO" check public/plate.mp4
+```
+
+### HyperFrames and GSAP
+
+Edit scene.html. Preserve the html, head and body elements for snapshot runtime injection. The wrapper builds a temporary index.html with clock values, an optional video layer, local GSAP, clock.js and public assets. Keep extra files under public/. Use window.studioClock.events for timed poses. Keep stable IDs, data-start, data-duration and data-track-index on each clip. Register the paused timeline at window.__timelines.studio. The host seeks it and controls video playback. Inspect both snapshots and the encoded result. Lint errors stop rendering.
+
+### Remotion
+
+Edit index.jsx. The Studio composition reads timing.json. Animate from useCurrentFrame() and useVideoConfig(). Use props.json for defaults or pass `--props customer.json` to stills and render. Each file is a JSON object. The starter accepts headline, edition and accent. For CSV projects map rows to validated JSON objects, test the longest values, then render with a distinct output filename per row. Review the [Remotion license](https://www.remotion.dev/docs/license/faq) before commercial deployment.
+
+### Common finish
+
+For either compositor, collect full-scene stills and a draft. Omit --sub and --shutter because the native tools own capture. Place exports outside public/. Use distinct names when preserving approved cuts.
+
+```sh
+python "$STUDIO" stills 0 .75 1.5
+python "$STUDIO" render --out draft.mp4
+python "$STUDIO" check draft.mp4
+# Inspect qa/draft/ and revise before delivery.
+python "$STUDIO" render
+python "$STUDIO" check film.mp4
+```
+
+## Four-second Canvas proof
 
 Run from a writable parent folder. The initializer refuses an existing destination. For an existing film skip initialization. Change output names to keep previous exports.
 
@@ -33,7 +94,7 @@ The sample cycles through four contacts. Keep a contact at zero and at least two
 
 Preview trusted local scenes using `python -m http.server 8000 --bind 127.0.0.1` from the film directory and open http://127.0.0.1:8000/film.html. The starter respects reduced motion. Direct file opening blocks the timeline fetch. Encoding serves local files internally with no server command. Keep dependencies under the film folder. The export contains only canvas pixels.
 
-The renderer checks repeatability at zero and loop closure at the duration. Final frames average 16 linear-light samples over a half-frame shutter. Use `--sub 1` for fast tests or `--shutter 0.25` for shorter trails. The output is H.264, yuv420p, BT.709. The checker is designed for short clips and holds downscaled frames in memory.
+The Canvas and Three.js renderer checks repeatability at zero and loop closure at the duration. Final frames average 16 linear-light samples over a half-frame shutter. Use `--sub 1` for fast tests or `--shutter 0.25` for shorter trails. The output is H.264, yuv420p, BT.709. The checker is designed for short clips and holds downscaled frames in memory.
 
 ## Optional 3D
 
@@ -47,7 +108,7 @@ Alternatively run `python models/mascot.py` in a dedicated environment with a ma
 
 ## Optional audio
 
-Use Sound for original music, effects or voice when available, or an authorized existing track. Keep the picture silent if the requested source is unavailable and explain what is missing. Prepare a duration-matched mix before encoding. Long tracks are trimmed. Short tracks fail the duration check if outside tolerance.
+Use Sound for original music, effects or voice when available, or an authorized existing track. Keep the picture silent if the requested source is unavailable and explain what is missing. Prepare a duration-matched mix before encoding. On all routes --audio replaces the entire audio track. Supply no override to retain scene audio in native compositions. Long tracks are trimmed. Short tracks fail the duration check if outside tolerance.
 
 ```sh
 python "$STUDIO" render --audio mix.wav --out scored.mp4

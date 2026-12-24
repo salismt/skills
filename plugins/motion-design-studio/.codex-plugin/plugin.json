@@ -1,6 +1,6 @@
 {
   "name": "motion-design-studio",
-  "description": "Direct short animations from key poses to a checked MP4, with an editable canvas scene, optional Blender model and frame-level review.",
+  "description": "Choose HyperFrames with GSAP, Three.js, Remotion or Canvas from a brief, then render and check an editable short film.",
   "homepage": "https://github.com/salismt/motion-design-studio",
   "skills": "./skills/",
   "author": {
@@ -8,7 +8,7 @@
   },
   "interface": {
     "displayName": "Motion Design Studio",
-    "shortDescription": "Direct short animations from key poses to a checked MP4, with an editable canvas scene, optional Blender model and frame-level review.",
+    "shortDescription": "Choose HyperFrames with GSAP, Three.js, Remotion or Canvas from a brief, then render and check an editable short film.",
     "category": "Productivity"
   }
 }

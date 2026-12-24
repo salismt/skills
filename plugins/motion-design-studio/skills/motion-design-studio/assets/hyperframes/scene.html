@@ -1,0 +1,38 @@
+<!doctype html>
+<html><head>
+<meta charset="utf-8">
+<style>
+  body { margin:0; font-family:"Helvetica Neue",Arial,sans-serif; color:#302044 }
+  #studio { position:relative; overflow:hidden; background:#f0eee6; width:__WIDTH__px; height:__HEIGHT__px; container-type:size }
+  video { position:absolute; inset:0; width:100%; height:100% }
+  h1 { position:absolute; left:6%; top:33%; margin:0; font:bold 8.5cqw/.88 "Helvetica Neue",Arial,sans-serif; letter-spacing:-.065em }
+  .tag { position:absolute; left:6%; top:10%; font:600 1.5cqw monospace; letter-spacing:.14em }
+  .petal { position:absolute; width:35cqw; height:9cqw; border-radius:5cqw; top:calc(50% - 4.5cqw); left:49% }
+</style></head><body>
+<div id="studio" data-composition-id="studio" data-width="__WIDTH__" data-height="__HEIGHT__" data-fps="__FPS__" data-start="0" data-duration="__DURATION__">
+  __BACKGROUND__
+  <span id="edition" class="clip tag" data-start="0" data-duration="__DURATION__" data-track-index="1">FORM STUDY / 01</span>
+  <h1 id="headline" class="clip" data-start="0" data-duration="__DURATION__" data-track-index="2">Soft<br>spring</h1>
+</div>
+<script src="clock.js"></script>
+<script src="gsap.min.js"></script>
+<script>
+  const { duration, events } = window.studioClock;
+  const stage = document.getElementById("studio");
+  const tl = gsap.timeline({ paused:true });
+  if (!stage.querySelector("video")) {
+    ["#472475","#7654b5","#a184e8","#ed532c","#ff9855","#ffc184"].forEach((color,i) => {
+      const petal = document.createElement("div");
+      petal.className = "petal";
+      petal.style.backgroundColor = color;
+      stage.appendChild(petal);
+      tl.fromTo(petal, { rotation:30*i }, {
+        rotation:30*i+360, duration, ease:"none"
+      }, 0);
+    });
+  }
+  tl.to("#headline", { yPercent:-9, yoyo:true, repeat:1, duration:duration/2, ease:"sine.inOut" }, 0);
+  window.__timelines = window.__timelines || {};
+  window.__timelines.studio = tl;
+</script>
+</body></html>
